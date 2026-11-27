@@ -9,11 +9,9 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useLanguage } from "@/i18n/LanguageProvider";
 
 const courseImages: Record<string, string> = {
-  "lip-pmu": "/Per6.jpeg",
-  "brow-pmu":
-    "https://images.unsplash.com/photo-1624617592484-77113b01d567?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwZXllYnJvd3MlMjBiZWF1dHklMjBhZXN0aGV0aWN8ZW58MXx8fHwxNzczNTgxMTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  lamination:
-    "https://images.unsplash.com/photo-1766050917257-27675ab4e33c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwYmVhdXR5JTIwc3R1ZGlvJTIwYWVzdGhldGljfGVufDF8fHx8MTc3MzU4MTEyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "lip-pmu": "/LipsNew.JPG",
+  "brow-pmu": "/Brow.PNG",
+  lamination: "/All.JPG",
 };
 
 const whyIcons = [Award, Users, BookOpen, Clock];
@@ -31,9 +29,9 @@ export default function TrainingPage() {
       <section className="relative py-32 px-4 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <ImageWithFallback
-            src="https://images.unsplash.com/photo-1596162627978-a4d115305dac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmZW1pbmluZSUyMHdvcmtzcGFjZSUyMGRlc2slMjBwaW5rfGVufDF8fHx8MTc3MzU4MTEzM3ww&ixlib=rb-4.1.0&q=80&w=1080"
+            src="/Personal.jpg"
             alt={t.training.title}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-[center_18%]"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
         </div>
@@ -128,7 +126,7 @@ export default function TrainingPage() {
                       </CardHeader>
 
                       <CardContent className="p-0">
-                        <div className="grid grid-cols-3 gap-4 mb-6 pb-6 border-b">
+                        <div className="grid grid-cols-2 gap-4 mb-6 pb-6 border-b">
                           <div>
                             <p className="text-sm text-muted-foreground mb-1 font-light">
                               {t.training.duration}
@@ -140,14 +138,6 @@ export default function TrainingPage() {
                               {t.training.level}
                             </p>
                             <p className="font-normal">{course.level}</p>
-                          </div>
-                          <div>
-                            <p className="text-sm text-muted-foreground mb-1 font-light">
-                              {t.training.price}
-                            </p>
-                            <p className="font-normal text-secondary-foreground">
-                              {course.price}
-                            </p>
                           </div>
                         </div>
 
@@ -170,7 +160,9 @@ export default function TrainingPage() {
                           size="lg"
                           className="w-full bg-primary text-primary-foreground"
                         >
-                          <Link href="/contact">{t.training.enroll}</Link>
+                          <a href="mailto:marinanozhka91@gmail.com">
+                            {t.training.enroll}
+                          </a>
                         </Button>
                       </CardContent>
                     </div>

@@ -15,11 +15,11 @@
   --popover-foreground: #0a0a0a;
   --primary: #0a0a0a;
   --primary-foreground: #ffffff;
-  --secondary: #ffc0cb;
-  --secondary-foreground: #0a0a0a;
+  --secondary: #ff4f9a;
+  --secondary-foreground: #ffffff;
   --muted: #f5f5f5;
   --muted-foreground: #737373;
-  --accent: #ffb3c1;
+  --accent: #ff7eb3;
   --accent-foreground: #0a0a0a;
   --destructive: #d4183d;
   --destructive-foreground: #ffffff;
@@ -29,7 +29,7 @@
   --switch-background: #cbced4;
   --font-weight-medium: 400;
   --font-weight-normal: 300;
-  --ring: #ffc0cb;
+  --ring: #ff4f9a;
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);

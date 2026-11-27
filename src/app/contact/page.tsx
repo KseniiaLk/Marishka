@@ -1,10 +1,12 @@
 "use client";
 
-import { Mail, Phone, MapPin, Clock, ArrowUpRight } from "lucide-react";
+import { Mail, MapPin, Clock, ArrowUpRight } from "lucide-react";
 import { InstagramIcon } from "@/components/icons";
+import { ImageWithFallback } from "@/components/figma/ImageWithFallback";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/i18n/LanguageProvider";
+import { BOOKING_URL } from "@/lib/booking";
 
 export default function ContactPage() {
   const { t } = useLanguage();
@@ -25,7 +27,7 @@ export default function ContactPage() {
       <section className="py-20 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            <Card>
+            <Card className="overflow-hidden">
               <CardHeader>
                 <CardTitle
                   className="text-3xl font-light"
@@ -34,12 +36,19 @@ export default function ContactPage() {
                   {t.contact.sendTitle}
                 </CardTitle>
               </CardHeader>
-              <CardContent>
+              <CardContent className="space-y-6">
+                <div className="aspect-[3/4] overflow-hidden rounded-lg">
+                  <ImageWithFallback
+                    src="/Contact.jpg"
+                    alt="Marina Nozhka"
+                    className="w-full h-full object-cover object-[center_30%]"
+                  />
+                </div>
                 <a
-                  href="https://l.instagram.com/?u=https%3A%2F%2Fwww.bokadirekt.se%2Fplaces%2Fmaryna-nozhka-pmu-137161%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaf_5DSb7stEVZ-CY5P19sMjgFxOm1UJq7KpEmgfH1EETR_xCf2vUaqVR3uHVA_aem_DENtd1VveuI8JUxOvi-oOw&e=AUD3KBcr754pr_mmOMaFQgM_QzbZPNuTHCRxrj3kVMc2ArR9hL4PwncQwn_NzqCpmPNTg-7Tq6xGTIv-nM9HCayZkEtTnXjiaayyuX-bGYGCg_lMjEDA2_D_t5YM9ZmTL5vkmxHdBTug"
+                  href={BOOKING_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block mb-3"
+                  className="inline-block"
                 >
                   <Button
                     size="lg"
@@ -79,21 +88,6 @@ export default function ContactPage() {
                         className="text-muted-foreground hover:text-foreground transition-colors font-light"
                       >
                         Pastellvägen 9, 121 36, Johanneshov
-                      </a>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-4">
-                    <div className="p-3 rounded-full bg-secondary/20">
-                      <Phone className="text-foreground" size={24} />
-                    </div>
-                    <div>
-                      <h4 className="font-normal mb-1">{t.contact.phoneLabel}</h4>
-                      <a
-                        href="tel:+46700000000"
-                        className="text-muted-foreground hover:text-foreground transition-colors"
-                      >
-                        +46 70 000 00 00
                       </a>
                     </div>
                   </div>

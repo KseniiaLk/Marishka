@@ -6,6 +6,7 @@ import { ImageWithFallback } from "@/components/figma/ImageWithFallback";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { useLanguage } from "@/i18n/LanguageProvider";
+import { BOOKING_URL } from "@/lib/booking";
 
 export default function HomePage() {
   const { t } = useLanguage();
@@ -15,46 +16,56 @@ export default function HomePage() {
       icon: Sparkles,
       title: t.home.service1Title,
       description: t.home.service1Desc,
-      image: "/Per1.jpeg",
+      image: "/Brow.PNG",
+      imageClass: "object-center",
     },
     {
       icon: Heart,
       title: t.home.service2Title,
       description: t.home.service2Desc,
-      image:
-        "https://images.unsplash.com/photo-1603543394745-9d100843680b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dGlmdWwlMjBleWVsYXNoZXMlMjBtYWNybyUyMGNsb3NldXB8ZW58MXx8fHwxNzczNTgxMTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      image: "/LashLami.JPG",
+      imageClass: "object-center",
     },
     {
       icon: GraduationCap,
       title: t.home.service3Title,
       description: t.home.service3Desc,
-      image:
-        "https://images.unsplash.com/photo-1596162627978-a4d115305dac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmZW1pbmluZSUyMHdvcmtzcGFjZSUyMGRlc2slMjBwaW5rfGVufDF8fHx8MTc3MzU4MTEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      image: "/PTraning.jpg",
+      imageClass: "object-[center_22%]",
     },
   ];
 
   return (
     <div>
-      <section className="relative h-[90vh] flex items-end justify-center overflow-hidden pb-16 sm:pb-24">
-        <div className="absolute inset-0 z-0">
+      <section className="relative min-h-[90vh] flex flex-col items-center justify-end bg-[#e6e6e6] pb-12 sm:pb-16">
+        <div className="absolute inset-0 z-0 flex items-center justify-center gap-2 sm:gap-4 p-3 sm:p-6">
           <ImageWithFallback
-            src="/Per2.jpeg"
-            alt="Beauty Studio"
-            className="w-full h-full object-cover object-[center_35%]"
+            src="/1-v2.jpg"
+            alt="Marina Nozhka"
+            className="max-h-full max-w-[32%] h-auto w-auto object-contain"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/30" />
+          <ImageWithFallback
+            src="/2.jpg"
+            alt="Marina Nozhka"
+            className="max-h-full max-w-[32%] h-auto w-auto object-contain"
+          />
+          <ImageWithFallback
+            src="/3.jpg"
+            alt="Marina Nozhka"
+            className="max-h-full max-w-[32%] h-auto w-auto object-contain"
+          />
         </div>
 
-        <div className="relative z-10 text-center text-white px-4">
+        <div className="relative z-10 text-center px-4">
           <Button
             asChild
             size="lg"
-            className="bg-secondary text-secondary-foreground hover:bg-secondary/90 text-lg px-8 py-6"
+            className="bg-secondary text-secondary-foreground hover:bg-secondary/90 text-lg px-8 py-6 shadow-md"
           >
-            <Link href="/contact">
+            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
               {t.home.book}
               <ArrowRight className="ml-2" size={20} />
-            </Link>
+            </a>
           </Button>
         </div>
       </section>
@@ -83,7 +94,7 @@ export default function HomePage() {
                   <ImageWithFallback
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    className={`w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 ${service.imageClass}`}
                   />
                 </div>
                 <CardContent className="p-6">
@@ -126,9 +137,9 @@ export default function HomePage() {
             <div className="relative">
               <div className="aspect-[3/4] rounded-lg overflow-hidden">
                 <ImageWithFallback
-                  src="/Per5.jpeg"
+                  src="/MEET_Marina.jpg"
                   alt="Marina Nozhka"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-[center_20%]"
                 />
               </div>
               <div className="absolute -bottom-6 -right-6 w-64 h-64 bg-secondary/20 rounded-lg -z-10" />
@@ -174,7 +185,9 @@ export default function HomePage() {
             size="lg"
             className="bg-secondary text-secondary-foreground hover:bg-secondary/90 text-lg px-8 py-6"
           >
-            <Link href="/contact">{t.home.schedule}</Link>
+            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+              {t.home.schedule}
+            </a>
           </Button>
         </div>
       </section>

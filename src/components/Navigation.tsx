@@ -27,17 +27,14 @@ export function Navigation() {
   return (
     <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-20">
-          <Link href="/" className="flex flex-col">
-            <span
-              className="text-2xl sm:text-3xl"
-              style={{ fontFamily: "var(--font-heading)" }}
-            >
-              Marina Nozhka
-            </span>
-            <span className="text-xs text-muted-foreground tracking-wider uppercase">
-              {t.nav.studio}
-            </span>
+        <div className="flex justify-between items-center h-24 sm:h-28">
+          <Link href="/" className="flex items-center shrink-0">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/Logo.JPG"
+              alt="Marina Nozhka"
+              className="h-20 sm:h-24 w-auto object-contain"
+            />
           </Link>
 
           <div className="hidden md:flex items-center gap-8">

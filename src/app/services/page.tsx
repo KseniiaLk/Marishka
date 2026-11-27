@@ -6,12 +6,14 @@ import { ImageWithFallback } from "@/components/figma/ImageWithFallback";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/i18n/LanguageProvider";
+import { BOOKING_URL } from "@/lib/booking";
 
 const serviceImages = [
-  "/Per1.jpeg",
-  "https://images.unsplash.com/photo-1624617592484-77113b01d567?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwZXllYnJvd3MlMjBiZWF1dHklMjBhZXN0aGV0aWN8ZW58MXx8fHwxNzczNTgxMTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "https://images.unsplash.com/photo-1761778304143-4c89e7dd2457?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBjb3NtZXRpY3MlMjBlbGVnYW50JTIwZmxhdGxheXxlbnwxfHx8fDE3NzM1ODExMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "https://images.unsplash.com/photo-1603543394745-9d100843680b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dGlmdWwlMjBleWVsYXNoZXMlMjBtYWNybyUyMGNsb3NldXB8ZW58MXx8fHwxNzczNTgxMTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "/LipP.PNG",
+  "/PerBrow.JPG",
+  "/LaserBrow.PNG",
+  "/EyeLami.JPG",
+  "/LashLami.JPG",
 ];
 
 export default function ServicesPage() {
@@ -42,7 +44,7 @@ export default function ServicesPage() {
               <Card key={index} className="overflow-hidden">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
                   <div
-                    className={`aspect-[4/3] lg:aspect-auto ${
+                    className={`aspect-[4/3] lg:aspect-auto min-h-[260px] bg-muted ${
                       index % 2 === 1 ? "lg:order-2" : ""
                     }`}
                   >
@@ -95,21 +97,19 @@ export default function ServicesPage() {
                           </p>
                           <p className="font-normal">{service.duration}</p>
                         </div>
-                        <div>
-                          <p className="text-sm text-muted-foreground font-light">
-                            {t.services.price}
-                          </p>
-                          <p className="font-normal text-secondary-foreground">
-                            {service.price}
-                          </p>
-                        </div>
                       </div>
 
                       <Button
                         asChild
                         className="bg-primary text-primary-foreground"
                       >
-                        <Link href="/contact">{t.services.book}</Link>
+                        <a
+                          href={BOOKING_URL}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {t.services.book}
+                        </a>
                       </Button>
                     </CardContent>
                   </div>
@@ -175,7 +175,9 @@ export default function ServicesPage() {
             size="lg"
             className="bg-secondary text-secondary-foreground hover:bg-secondary/90"
           >
-            <Link href="/contact">{t.services.freeConsult}</Link>
+            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+              {t.services.freeConsult}
+            </a>
           </Button>
         </div>
       </section>

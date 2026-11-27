@@ -116,6 +116,21 @@ const en = {
         price: "From 4,500 SEK",
       },
       {
+        title: "Laser Brow Removal",
+        description:
+          "Safe laser removal of unwanted or outdated permanent eyebrow makeup",
+        benefits: [
+          "Gentle laser technology",
+          "Removes old permanent makeup",
+          "Prepares skin for a new look",
+          "Suitable for failed or faded brows",
+          "Session plan tailored to your skin",
+          "Minimal downtime",
+        ],
+        duration: "30-60 minutes",
+        price: "From 1,500 SEK",
+      },
+      {
         title: "Eyebrow Lamination",
         description:
           "Get fuller, fluffier brows with our professional lamination treatment",
@@ -183,7 +198,7 @@ const en = {
       },
       {
         title: "Small Class Sizes",
-        description: "Maximum 4 students per class for personalized attention",
+        description: "Maximum 2 students per class for personalized attention",
       },
       {
         title: "Hands-On Practice",
@@ -264,6 +279,7 @@ const en = {
     options: {
       lip: "Permanent Lip Makeup",
       brow: "Permanent Eyebrow Makeup",
+      laserBrow: "Laser Brow Removal",
       browLam: "Eyebrow Lamination",
       lashLam: "Lash Lamination",
       training: "Training Course",
@@ -290,12 +306,12 @@ const en = {
     ],
     responseTitle: "Response Time",
     responseText:
-      "I typically respond to all inquiries within 24 hours during business days. For urgent matters, please call directly.",
+      "I typically respond to all inquiries within 24 hours during business days. For urgent matters, please message me on Instagram.",
     faqTitle: "Frequently Asked Questions",
     faqs: [
       {
         q: "How do I book an appointment?",
-        a: "You can book an appointment by filling out the contact form above, calling me directly, or sending a message on Instagram. I'll confirm availability and schedule your session.",
+        a: "You can book an appointment through the Boka tid button above or by sending a message on Instagram. I'll confirm availability and schedule your session.",
       },
       {
         q: "Do you offer consultations?",
@@ -416,6 +432,21 @@ const uk: Dictionary = {
         price: "Від 4 500 SEK",
       },
       {
+        title: "Лазерне видалення брів",
+        description:
+          "Безпечне лазерне видалення небажаного або застарілого перманенту брів",
+        benefits: [
+          "Делікатна лазерна технологія",
+          "Видаляє старий перманентний макіяж",
+          "Готує шкіру до нового образу",
+          "Підходить для невдалих або вицвілих брів",
+          "Індивідуальний план сеансів",
+          "Мінімальний період відновлення",
+        ],
+        duration: "30–60 хвилин",
+        price: "Від 1 500 SEK",
+      },
+      {
         title: "Ламінування брів",
         description:
           "Об'ємні, доглянуті брови завдяки професійному ламінуванню",
@@ -483,7 +514,7 @@ const uk: Dictionary = {
       },
       {
         title: "Невеликі групи",
-        description: "Максимум 4 учні в групі для індивідуальної уваги",
+        description: "Максимум 2 учні в групі для індивідуальної уваги",
       },
       {
         title: "Практика",
@@ -564,6 +595,7 @@ const uk: Dictionary = {
     options: {
       lip: "Перманент губ",
       brow: "Перманент брів",
+      laserBrow: "Лазерне видалення брів",
       browLam: "Ламінування брів",
       lashLam: "Ламінування вій",
       training: "Навчальний курс",
@@ -590,12 +622,12 @@ const uk: Dictionary = {
     ],
     responseTitle: "Час відповіді",
     responseText:
-      "Зазвичай відповідаю протягом 24 годин у робочі дні. У термінових випадках — телефонуйте.",
+      "Зазвичай відповідаю протягом 24 годин у робочі дні. У термінових випадках — напишіть в Instagram.",
     faqTitle: "Часті запитання",
     faqs: [
       {
         q: "Як записатися?",
-        a: "Заповніть форму вище, зателефонуйте або напишіть в Instagram. Я підтверджу час і запишу вас.",
+        a: "Запишіться через кнопку Boka tid вище або напишіть в Instagram. Я підтверджу час і запишу вас.",
       },
       {
         q: "Чи є консультації?",
@@ -716,6 +748,21 @@ const ru: Dictionary = {
         price: "От 4 500 SEK",
       },
       {
+        title: "Лазерное удаление бровей",
+        description:
+          "Безопасное лазерное удаление нежелательного или устаревшего перманента бровей",
+        benefits: [
+          "Деликатная лазерная технология",
+          "Удаляет старый перманентный макияж",
+          "Готовит кожу к новому образу",
+          "Подходит для неудачных или выцветших бровей",
+          "Индивидуальный план сеансов",
+          "Минимальный период восстановления",
+        ],
+        duration: "30–60 минут",
+        price: "От 1 500 SEK",
+      },
+      {
         title: "Ламинирование бровей",
         description:
           "Объёмные, ухоженные брови благодаря профессиональному ламинированию",
@@ -783,7 +830,7 @@ const ru: Dictionary = {
       },
       {
         title: "Небольшие группы",
-        description: "Максимум 4 ученика в группе для индивидуального внимания",
+        description: "Максимум 2 ученика в группе для индивидуального внимания",
       },
       {
         title: "Практика",
@@ -864,6 +911,7 @@ const ru: Dictionary = {
     options: {
       lip: "Перманент губ",
       brow: "Перманент бровей",
+      laserBrow: "Лазерное удаление бровей",
       browLam: "Ламинирование бровей",
       lashLam: "Ламинирование ресниц",
       training: "Обучающий курс",
@@ -890,12 +938,12 @@ const ru: Dictionary = {
     ],
     responseTitle: "Время ответа",
     responseText:
-      "Обычно отвечаю в течение 24 часов в рабочие дни. В срочных случаях — звоните.",
+      "Обычно отвечаю в течение 24 часов в рабочие дни. В срочных случаях — напишите в Instagram.",
     faqTitle: "Частые вопросы",
     faqs: [
       {
         q: "Как записаться?",
-        a: "Заполните форму выше, позвоните или напишите в Instagram. Я подтвержу время и запишу вас.",
+        a: "Запишитесь через кнопку Boka tid выше или напишите в Instagram. Я подтвержу время и запишу вас.",
       },
       {
         q: "Есть ли консультации?",

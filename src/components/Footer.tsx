@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { InstagramIcon } from "@/components/icons";
 import { useLanguage } from "@/i18n/LanguageProvider";
 
@@ -36,15 +36,6 @@ export function Footer() {
                 </a>
               </div>
               <div className="flex items-center gap-2 text-gray-300">
-                <Phone size={16} />
-                <a
-                  href="tel:+46700000000"
-                  className="hover:text-secondary transition-colors"
-                >
-                  +46 70 000 00 00
-                </a>
-              </div>
-              <div className="flex items-center gap-2 text-gray-300">
                 <Mail size={16} />
                 <a
                   href="mailto:marinanozhka91@gmail.com"
@@ -69,7 +60,7 @@ export function Footer() {
                 <InstagramIcon size={24} />
               </a>
               <a
-                href="https://tiktok.com"
+                href="https://www.tiktok.com/@marina_pmu_stockholm?_r=1&_t=ZN-9Bkot3QTzXC"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-secondary transition-colors"
