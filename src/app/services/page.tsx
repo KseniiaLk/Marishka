@@ -44,14 +44,14 @@ export default function ServicesPage() {
               <Card key={index} className="overflow-hidden">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
                   <div
-                    className={`aspect-[4/3] lg:aspect-auto min-h-[260px] bg-muted ${
+                    className={`bg-muted ${
                       index % 2 === 1 ? "lg:order-2" : ""
                     }`}
                   >
                     <ImageWithFallback
                       src={service.image}
                       alt={service.title}
-                      className="w-full h-full object-cover"
+                      className="w-full h-auto object-contain lg:aspect-[4/3] lg:h-full lg:object-cover"
                     />
                   </div>
 

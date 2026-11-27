@@ -37,26 +37,26 @@ export default function HomePage() {
 
   return (
     <div>
-      <section className="relative min-h-[90vh] flex flex-col items-center justify-end bg-[#e6e6e6] pb-12 sm:pb-16">
-        <div className="absolute inset-0 z-0 flex items-center justify-center gap-2 sm:gap-4 p-3 sm:p-6">
+      <section className="relative flex flex-col items-center bg-[#e6e6e6] pb-10 pt-4 md:min-h-[90vh] md:justify-end md:pb-16 md:pt-0">
+        <div className="z-0 flex w-full items-end justify-center gap-1.5 px-2 sm:gap-3 sm:px-4 md:absolute md:inset-0 md:items-center md:gap-4 md:p-6">
           <ImageWithFallback
             src="/1-v2.jpg"
             alt="Marina Nozhka"
-            className="max-h-full max-w-[32%] h-auto w-auto object-contain"
+            className="h-auto w-[32%] max-h-[50vh] object-contain md:max-h-full md:max-w-[32%] md:w-auto"
           />
           <ImageWithFallback
             src="/2.jpg"
             alt="Marina Nozhka"
-            className="max-h-full max-w-[32%] h-auto w-auto object-contain"
+            className="h-auto w-[32%] max-h-[50vh] object-contain md:max-h-full md:max-w-[32%] md:w-auto"
           />
           <ImageWithFallback
             src="/3.jpg"
             alt="Marina Nozhka"
-            className="max-h-full max-w-[32%] h-auto w-auto object-contain"
+            className="h-auto w-[32%] max-h-[50vh] object-contain md:max-h-full md:max-w-[32%] md:w-auto"
           />
         </div>
 
-        <div className="relative z-10 text-center px-4">
+        <div className="relative z-10 mt-6 text-center px-4 md:mt-0">
           <Button
             asChild
             size="lg"
@@ -94,7 +94,7 @@ export default function HomePage() {
                   <ImageWithFallback
                     src={service.image}
                     alt={service.title}
-                    className={`w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 ${service.imageClass}`}
+                    className={`w-full h-full object-cover md:group-hover:scale-105 md:transition-transform md:duration-300 ${service.imageClass}`}
                   />
                 </div>
                 <CardContent className="p-6">
@@ -135,11 +135,11 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
-              <div className="aspect-[3/4] rounded-lg overflow-hidden">
+              <div className="rounded-lg overflow-hidden bg-muted">
                 <ImageWithFallback
                   src="/MEET_Marina.jpg"
                   alt="Marina Nozhka"
-                  className="w-full h-full object-cover object-[center_20%]"
+                  className="w-full h-auto object-contain md:aspect-[3/4] md:h-full md:object-cover md:object-[center_20%]"
                 />
               </div>
               <div className="absolute -bottom-6 -right-6 w-64 h-64 bg-secondary/20 rounded-lg -z-10" />
