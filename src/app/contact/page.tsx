@@ -12,15 +12,24 @@ export default function ContactPage() {
   const { t } = useLanguage();
   return (
     <div>
-      <section className="bg-gradient-to-br from-secondary/10 to-accent/10 py-20 px-4">
-        <div className="max-w-4xl mx-auto text-center">
+      <section className="relative py-32 px-4 overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <ImageWithFallback
+            src="/Finish.JPG"
+            alt={t.contact.title}
+            className="w-full h-full object-cover object-[center_30%]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
+        </div>
+
+        <div className="relative z-10 max-w-4xl mx-auto text-center text-white">
           <h1
             className="text-5xl sm:text-6xl mb-6"
             style={{ fontFamily: "var(--font-heading)" }}
           >
             {t.contact.title}
           </h1>
-          <p className="text-xl text-muted-foreground">{t.contact.subtitle}</p>
+          <p className="text-xl sm:text-2xl text-gray-200">{t.contact.subtitle}</p>
         </div>
       </section>
 
@@ -39,9 +48,9 @@ export default function ContactPage() {
               <CardContent className="space-y-6">
                 <div className="aspect-[3/4] overflow-hidden rounded-lg">
                   <ImageWithFallback
-                    src="/Contact.jpg"
+                    src="/NewMarish.JPG"
                     alt="Marina Nozhka"
-                    className="w-full h-full object-cover object-[center_30%]"
+                    className="w-full h-full object-cover object-[center_18%]"
                   />
                 </div>
                 <a

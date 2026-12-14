@@ -25,19 +25,18 @@ export function Navigation() {
   };
 
   return (
-    <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-border">
+    <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-24 sm:h-28">
-          <Link href="/" className="flex items-center shrink-0">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/Logo.JPG"
-              alt="Marina Nozhka"
-              className="h-20 sm:h-24 w-auto object-contain"
-            />
-          </Link>
+        <div className="relative flex items-center h-16">
+          <button
+            className="p-2 md:hidden"
+            onClick={() => setIsOpen(!isOpen)}
+            aria-label={t.nav.menu}
+          >
+            {isOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
 
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center gap-10">
             {links.map((link) => (
               <Link
                 key={link.href}
@@ -51,29 +50,21 @@ export function Navigation() {
                 {link.label}
               </Link>
             ))}
-            <LanguageSwitcher />
           </div>
 
-          <div className="flex md:hidden items-center gap-2">
+          <div className="ml-auto flex items-center">
             <LanguageSwitcher />
-            <button
-              className="p-2"
-              onClick={() => setIsOpen(!isOpen)}
-              aria-label={t.nav.menu}
-            >
-              {isOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
           </div>
         </div>
 
         {isOpen && (
-          <div className="md:hidden pb-4">
+          <div className="md:hidden pb-4 text-left">
             {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className={`block py-3 transition-colors ${
+                className={`block py-3 text-left transition-colors ${
                   isActive(link.href)
                     ? "text-foreground font-medium"
                     : "text-muted-foreground"

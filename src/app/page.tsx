@@ -37,34 +37,34 @@ export default function HomePage() {
 
   return (
     <div>
-      <section className="relative flex flex-col items-center bg-[#e6e6e6] pb-10 pt-4 md:min-h-[90vh] md:justify-end md:pb-16 md:pt-0">
-        <div className="z-0 flex w-full items-end justify-center gap-1.5 px-2 sm:gap-3 sm:px-4 md:absolute md:inset-0 md:items-center md:gap-4 md:p-6">
+      <section>
+        <div className="grid min-h-[22rem] grid-cols-[1fr_minmax(7.5rem,18rem)_1fr] overflow-hidden sm:min-h-[28rem] lg:min-h-[32rem]">
           <ImageWithFallback
-            src="/1-v2.jpg"
+            src="/1.jpg"
             alt="Marina Nozhka"
-            className="h-auto w-[32%] max-h-[50vh] object-contain md:max-h-full md:max-w-[32%] md:w-auto"
+            className="h-full w-full min-h-[22rem] object-cover object-[center_18%] sm:min-h-[28rem] lg:min-h-[32rem]"
           />
-          <ImageWithFallback
-            src="/2.jpg"
-            alt="Marina Nozhka"
-            className="h-auto w-[32%] max-h-[50vh] object-contain md:max-h-full md:max-w-[32%] md:w-auto"
-          />
+          <div className="flex items-center justify-center bg-[#fff0f5] px-2 sm:px-4">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/Logo.JPG"
+              alt="Marina Nozhka"
+              className="w-full max-w-[240px] object-contain mix-blend-multiply"
+            />
+          </div>
           <ImageWithFallback
             src="/3.jpg"
             alt="Marina Nozhka"
-            className="h-auto w-[32%] max-h-[50vh] object-contain md:max-h-full md:max-w-[32%] md:w-auto"
+            className="h-full w-full min-h-[22rem] object-cover object-[center_22%] sm:min-h-[28rem] lg:min-h-[32rem]"
           />
         </div>
-
-        <div className="relative z-10 mt-6 text-center px-4 md:mt-0">
+        <div className="flex justify-center py-10">
           <Button
             asChild
-            size="lg"
-            className="bg-secondary text-secondary-foreground hover:bg-secondary/90 text-lg px-8 py-6 shadow-md"
+            className="h-auto rounded-full border border-secondary bg-secondary px-10 py-4 text-[12px] tracking-[0.28em] text-white shadow-[0_12px_32px_rgba(255,79,154,0.4)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-secondary hover:shadow-[0_16px_36px_rgba(255,79,154,0.28)] sm:px-12 sm:text-[13px]"
           >
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
               {t.home.book}
-              <ArrowRight className="ml-2" size={20} />
             </a>
           </Button>
         </div>

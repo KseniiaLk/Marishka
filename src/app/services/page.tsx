@@ -9,7 +9,7 @@ import { useLanguage } from "@/i18n/LanguageProvider";
 import { BOOKING_URL } from "@/lib/booking";
 
 const serviceImages = [
-  "/LipP.PNG",
+  "/NewLips.PNG",
   "/PerBrow.JPG",
   "/LaserBrow.PNG",
   "/EyeLami.JPG",
