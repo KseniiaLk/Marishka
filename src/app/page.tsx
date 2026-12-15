@@ -38,13 +38,13 @@ export default function HomePage() {
   return (
     <div>
       <section>
-        <div className="grid min-h-[22rem] grid-cols-[1fr_minmax(7.5rem,18rem)_1fr] overflow-hidden sm:min-h-[28rem] lg:min-h-[32rem]">
+        <div className="grid grid-cols-[1fr_minmax(4.5rem,22%)_1fr] items-end bg-[#fff0f5] md:min-h-[28rem] md:grid-cols-[1fr_minmax(7.5rem,18rem)_1fr] md:items-stretch md:overflow-hidden lg:min-h-[32rem]">
           <ImageWithFallback
             src="/1.jpg"
             alt="Marina Nozhka"
-            className="h-full w-full min-h-[22rem] object-cover object-[center_18%] sm:min-h-[28rem] lg:min-h-[32rem]"
+            className="h-auto w-full object-contain md:h-full md:min-h-[28rem] md:object-cover md:object-[center_18%] lg:min-h-[32rem]"
           />
-          <div className="flex items-center justify-center bg-[#fff0f5] px-2 sm:px-4">
+          <div className="flex items-center justify-center self-center px-1 sm:px-4 md:self-stretch">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/Logo.JPG"
@@ -55,7 +55,7 @@ export default function HomePage() {
           <ImageWithFallback
             src="/3.jpg"
             alt="Marina Nozhka"
-            className="h-full w-full min-h-[22rem] object-cover object-[center_22%] sm:min-h-[28rem] lg:min-h-[32rem]"
+            className="h-auto w-full object-contain md:h-full md:min-h-[28rem] md:object-cover md:object-[center_22%] lg:min-h-[32rem]"
           />
         </div>
         <div className="flex justify-center py-10">
