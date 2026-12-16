@@ -38,24 +38,17 @@ export default function HomePage() {
   return (
     <div>
       <section>
-        <div className="grid grid-cols-[1fr_minmax(4.5rem,22%)_1fr] items-end bg-[#fff0f5] md:min-h-[28rem] md:grid-cols-[1fr_minmax(7.5rem,18rem)_1fr] md:items-stretch md:overflow-hidden lg:min-h-[32rem]">
+        <div className="relative overflow-hidden bg-[#ece6e1]">
           <ImageWithFallback
-            src="/1.jpg"
+            src="/Test1.jpg"
             alt="Marina Nozhka"
-            className="h-auto w-full object-contain md:h-full md:min-h-[28rem] md:object-cover md:object-[center_18%] lg:min-h-[32rem]"
+            className="h-auto w-full object-contain -mt-[58%] -mb-[16%] sm:-mt-[62%] sm:-mb-[18%] md:-mt-[66%] md:-mb-[22%]"
           />
-          <div className="flex items-center justify-center self-center px-1 sm:px-4 md:self-stretch">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/Logo.JPG"
-              alt="Marina Nozhka"
-              className="w-full max-w-[240px] object-contain mix-blend-multiply"
-            />
-          </div>
-          <ImageWithFallback
-            src="/3.jpg"
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/Logo.JPG"
             alt="Marina Nozhka"
-            className="h-auto w-full object-contain md:h-full md:min-h-[28rem] md:object-cover md:object-[center_22%] lg:min-h-[32rem]"
+            className="pointer-events-none absolute top-[6%] right-[5%] w-[26%] max-w-[240px] object-contain mix-blend-multiply sm:right-[7%] sm:w-[20%] md:w-[16%]"
           />
         </div>
         <div className="flex justify-center py-10">
@@ -106,7 +99,7 @@ export default function HomePage() {
                       />
                     </div>
                     <h3
-                      className="text-2xl font-light"
+                      className="text-2xl font-semibold tracking-tight"
                       style={{ fontFamily: "var(--font-heading)" }}
                     >
                       {service.title}
@@ -147,7 +140,7 @@ export default function HomePage() {
 
             <div>
               <h2
-                className="text-4xl sm:text-5xl mb-6 font-light"
+                className="text-4xl sm:text-5xl mb-6 font-semibold tracking-tight"
                 style={{ fontFamily: "var(--font-heading)" }}
               >
                 {t.home.aboutTitle}
@@ -171,7 +164,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-black text-white py-20 px-4">
+      <section className="dusk-band text-white py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h2
             className="text-4xl sm:text-5xl mb-6"

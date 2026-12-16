@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Award, BookOpen, Users, Clock } from "lucide-react";
 import { ImageWithFallback } from "@/components/figma/ImageWithFallback";
+import { PageHero } from "@/components/PageHero";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/i18n/LanguageProvider";
@@ -132,7 +133,7 @@ function CourseCarousel({
               <div className="p-6 sm:p-8">
                 <CardHeader className="mb-6 p-0">
                   <CardTitle
-                    className="mb-4 text-2xl font-light sm:text-3xl"
+                    className="mb-4 text-2xl font-semibold tracking-tight sm:text-3xl"
                     style={{ fontFamily: "var(--font-heading)" }}
                   >
                     {course.title}
@@ -212,28 +213,7 @@ export default function TrainingPage() {
 
   return (
     <div>
-      <section className="relative py-32 px-4 overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <ImageWithFallback
-            src="/Personal.jpg"
-            alt={t.training.title}
-            className="w-full h-full object-cover object-[center_18%]"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
-        </div>
-
-        <div className="relative z-10 max-w-4xl mx-auto text-center text-white">
-          <h1
-            className="text-5xl sm:text-6xl mb-6"
-            style={{ fontFamily: "var(--font-heading)" }}
-          >
-            {t.training.title}
-          </h1>
-          <p className="text-xl sm:text-2xl mb-8 text-gray-200">
-            {t.training.subtitle}
-          </p>
-        </div>
-      </section>
+      <PageHero title={t.training.title} subtitle={t.training.subtitle} />
 
       <section className="py-20 px-4 bg-muted/30">
         <div className="max-w-7xl mx-auto">
@@ -286,7 +266,7 @@ export default function TrainingPage() {
         </div>
       </section>
 
-      <section className="bg-black text-white py-20 px-4">
+      <section className="dusk-band text-white py-20 px-4">
         <div className="max-w-4xl mx-auto">
           <h2
             className="text-4xl text-center mb-12"

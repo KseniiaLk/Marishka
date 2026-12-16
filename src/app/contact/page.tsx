@@ -3,6 +3,7 @@
 import { Mail, MapPin, Clock, ArrowUpRight } from "lucide-react";
 import { InstagramIcon } from "@/components/icons";
 import { ImageWithFallback } from "@/components/figma/ImageWithFallback";
+import { PageHero } from "@/components/PageHero";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/i18n/LanguageProvider";
@@ -12,26 +13,7 @@ export default function ContactPage() {
   const { t } = useLanguage();
   return (
     <div>
-      <section className="relative py-32 px-4 overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <ImageWithFallback
-            src="/Finish.JPG"
-            alt={t.contact.title}
-            className="w-full h-full object-cover object-[center_30%]"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
-        </div>
-
-        <div className="relative z-10 max-w-4xl mx-auto text-center text-white">
-          <h1
-            className="text-5xl sm:text-6xl mb-6"
-            style={{ fontFamily: "var(--font-heading)" }}
-          >
-            {t.contact.title}
-          </h1>
-          <p className="text-xl sm:text-2xl text-gray-200">{t.contact.subtitle}</p>
-        </div>
-      </section>
+      <PageHero title={t.contact.title} subtitle={t.contact.subtitle} />
 
       <section className="py-20 px-4">
         <div className="max-w-7xl mx-auto">
@@ -39,7 +21,7 @@ export default function ContactPage() {
             <Card className="overflow-hidden">
               <CardHeader>
                 <CardTitle
-                  className="text-3xl font-light"
+                  className="text-3xl font-semibold tracking-tight"
                   style={{ fontFamily: "var(--font-heading)" }}
                 >
                   {t.contact.sendTitle}
@@ -77,7 +59,7 @@ export default function ContactPage() {
               <Card>
                 <CardHeader>
                   <CardTitle
-                    className="text-3xl font-light"
+                    className="text-3xl font-semibold tracking-tight"
                     style={{ fontFamily: "var(--font-heading)" }}
                   >
                     {t.contact.infoTitle}

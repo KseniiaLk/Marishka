@@ -25,9 +25,9 @@ export function Navigation() {
   };
 
   return (
-    <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative flex items-center h-16">
+    <nav className="sticky top-3 z-50 px-3 sm:px-4">
+      <div className="max-w-5xl mx-auto rounded-2xl border border-white/50 bg-white/35 px-3 shadow-[0_8px_40px_rgba(42,21,36,0.12)] backdrop-blur-xl sm:rounded-full sm:px-6">
+        <div className="relative flex items-center h-14">
           <button
             className="p-2 md:hidden"
             onClick={() => setIsOpen(!isOpen)}

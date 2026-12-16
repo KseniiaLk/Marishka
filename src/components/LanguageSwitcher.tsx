@@ -22,10 +22,10 @@ export function LanguageSwitcher({ className }: { className?: string }) {
           aria-pressed={locale === item.code}
           title={item.label}
           className={cn(
-            "flex h-9 w-9 items-center justify-center rounded-md text-xs font-semibold tracking-wide transition-all",
+            "flex h-8 w-8 items-center justify-center rounded-full text-xs font-semibold tracking-wide transition-all",
             locale === item.code
-              ? "bg-secondary/40 ring-2 ring-secondary"
-              : "opacity-60 hover:opacity-100 hover:bg-muted",
+              ? "bg-secondary/50 text-white ring-2 ring-secondary/80"
+              : "opacity-60 hover:opacity-100 hover:bg-white/50",
           )}
         >
           <span aria-hidden="true">{item.code.toUpperCase()}</span>

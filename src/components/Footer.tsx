@@ -8,12 +8,12 @@ export function Footer() {
   const { t } = useLanguage();
 
   return (
-    <footer className="bg-black text-white">
+    <footer className="relative z-10 dusk-band text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
             <h3
-              className="text-2xl mb-4 font-light"
+              className="text-2xl mb-4 font-semibold tracking-tight"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               Marina Nozhka
@@ -80,7 +80,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-gray-800 mt-8 pt-8 text-center text-sm text-gray-400 font-light">
+        <div className="border-t border-white/15 mt-8 pt-8 text-center text-sm text-white/60 font-light">
           <p>
             &copy; {new Date().getFullYear()} {t.footer.rights}
           </p>

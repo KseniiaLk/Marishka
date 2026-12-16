@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { Check } from "lucide-react";
 import { ImageWithFallback } from "@/components/figma/ImageWithFallback";
+import { PageHero } from "@/components/PageHero";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/i18n/LanguageProvider";
@@ -10,7 +11,7 @@ import { BOOKING_URL } from "@/lib/booking";
 
 const serviceImages = [
   "/NewLips.PNG",
-  "/PerBrow.JPG",
+  "/Powder.JPG",
   "/LaserBrow.PNG",
   "/EyeLami.JPG",
   "/LashLami.JPG",
@@ -25,17 +26,7 @@ export default function ServicesPage() {
 
   return (
     <div>
-      <section className="bg-gradient-to-br from-secondary/10 to-accent/10 py-20 px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <h1
-            className="text-5xl sm:text-6xl mb-6"
-            style={{ fontFamily: "var(--font-heading)" }}
-          >
-            {t.services.title}
-          </h1>
-          <p className="text-xl text-muted-foreground">{t.services.subtitle}</p>
-        </div>
-      </section>
+      <PageHero title={t.services.title} subtitle={t.services.subtitle} />
 
       <section className="py-20 px-4">
         <div className="max-w-7xl mx-auto">
@@ -62,7 +53,7 @@ export default function ServicesPage() {
                   >
                     <CardHeader className="p-0 mb-6">
                       <CardTitle
-                        className="text-3xl sm:text-4xl mb-4 font-light"
+                        className="text-3xl sm:text-4xl mb-4 font-semibold tracking-tight"
                         style={{ fontFamily: "var(--font-heading)" }}
                       >
                         {service.title}

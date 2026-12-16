@@ -5,37 +5,37 @@
 
 :root {
   --font-size: 16px;
-  --font-heading: var(--font-fraunces), var(--font-manrope), serif;
-  --font-body: var(--font-manrope), "Manrope", sans-serif;
-  --background: #fff5f8;
-  --foreground: #0a0a0a;
-  --card: #ffffff;
-  --card-foreground: #0a0a0a;
-  --popover: #ffffff;
-  --popover-foreground: #0a0a0a;
-  --primary: #0a0a0a;
-  --primary-foreground: #ffffff;
-  --secondary: #ff4f9a;
+  --font-heading: var(--font-cormorant), "Cormorant Garamond", serif;
+  --font-body: var(--font-alegreya), "Alegreya", serif;
+  --background: #f6eaf2;
+  --foreground: #2a1524;
+  --card: rgba(255, 250, 252, 0.72);
+  --card-foreground: #2a1524;
+  --popover: #fffafc;
+  --popover-foreground: #2a1524;
+  --primary: #3d1a36;
+  --primary-foreground: #fff7fa;
+  --secondary: #e85a8c;
   --secondary-foreground: #ffffff;
-  --muted: #fce8ef;
-  --muted-foreground: #737373;
-  --accent: #ff7eb3;
-  --accent-foreground: #0a0a0a;
+  --muted: #f3dce8;
+  --muted-foreground: #6a4456;
+  --accent: #c9a0d4;
+  --accent-foreground: #2a1524;
   --destructive: #d4183d;
   --destructive-foreground: #ffffff;
-  --border: rgba(0, 0, 0, 0.1);
+  --border: rgba(201, 120, 150, 0.22);
   --input: transparent;
-  --input-background: #f3f3f5;
+  --input-background: rgba(255, 250, 252, 0.8);
   --switch-background: #cbced4;
   --font-weight-medium: 400;
-  --font-weight-normal: 300;
-  --ring: #ff4f9a;
+  --font-weight-normal: 400;
+  --ring: #e85a8c;
+  --radius: 1.25rem;
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
-  --radius: 0.625rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: #030213;
@@ -86,7 +86,7 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
   --font-sans: var(--font-body);
-  --font-heading: var(--font-fraunces), var(--font-manrope), serif;
+  --font-heading: var(--font-cormorant), "Cormorant Garamond", serif;
 }
 
 @layer base {
@@ -95,13 +95,54 @@
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply text-foreground;
     font-family: var(--font-body);
-    font-weight: 300;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 1.75;
+    background-color: var(--background);
+    background-image:
+      radial-gradient(ellipse 90% 55% at 50% -12%, #5a2a4a 0%, transparent 58%),
+      radial-gradient(ellipse 50% 40% at 100% 8%, rgba(232, 90, 140, 0.28), transparent 70%),
+      radial-gradient(ellipse 45% 35% at 0% 30%, rgba(107, 58, 122, 0.18), transparent 65%),
+      linear-gradient(180deg, #e9d0dc 0%, #f6eaf2 18%, #fbf4f7 100%);
+    background-attachment: fixed;
+  }
+
+  .dusk-band {
+    background:
+      radial-gradient(ellipse at top, rgba(232, 90, 140, 0.35), transparent 55%),
+      linear-gradient(135deg, #2a1528 0%, #4a2048 48%, #1a1020 100%);
+  }
+
+  .blossom-petal {
+    animation-name: petal-fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+  }
+
+  @keyframes petal-fall {
+    0% {
+      transform: translate3d(0, 0, 0) rotate(0deg);
+      opacity: 0;
+    }
+    8% {
+      opacity: 0.9;
+    }
+    100% {
+      transform: translate3d(var(--drift), 115vh, 0) rotate(420deg);
+      opacity: 0.15;
+    }
   }
 
   html {
     font-size: var(--font-size);
+  }
+
+  p {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    font-weight: 400;
   }
 
   h1,
@@ -111,6 +152,38 @@
   h5,
   h6 {
     font-family: var(--font-heading);
-    font-weight: 400;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-style: italic;
+    background-image: linear-gradient(
+      118deg,
+      #2a1524 0%,
+      #6b2d4a 45%,
+      #e85a8c 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .dusk-band h1,
+  .dusk-band h2,
+  .dusk-band h3,
+  .dusk-band h4,
+  .text-white h1,
+  .text-white h2,
+  .text-white h3 {
+    background-image: none;
+    -webkit-background-clip: unset;
+    background-clip: unset;
+    color: #fff;
+    -webkit-text-fill-color: #fff;
   }
 }
