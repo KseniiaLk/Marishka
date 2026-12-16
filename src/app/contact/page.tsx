@@ -13,7 +13,7 @@ export default function ContactPage() {
   const { t } = useLanguage();
   return (
     <div>
-      <PageHero title={t.contact.title} subtitle={t.contact.subtitle} />
+      <PageHero title={t.contact.title} titlePlacement="bottom" />
 
       <section className="py-20 px-4">
         <div className="max-w-7xl mx-auto">

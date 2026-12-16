@@ -213,7 +213,7 @@ export default function TrainingPage() {
 
   return (
     <div>
-      <PageHero title={t.training.title} subtitle={t.training.subtitle} />
+      <PageHero title={t.training.title} titlePlacement="bottom" />
 
       <section className="py-20 px-4 bg-muted/30">
         <div className="max-w-7xl mx-auto">
