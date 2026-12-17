@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect } from "react";
 import { Check } from "lucide-react";
 import { ImageWithFallback } from "@/components/figma/ImageWithFallback";
 import { PageHero } from "@/components/PageHero";
@@ -17,12 +18,38 @@ const serviceImages = [
   "/LashLami.JPG",
 ];
 
+const serviceIds = [
+  "permanent-makeup",
+  "permanent-eyebrow",
+  "laser-brow-removal",
+  "brow-lash",
+  "lash-lamination",
+];
+
 export default function ServicesPage() {
   const { t } = useLanguage();
   const services = t.services.items.map((item, index) => ({
     ...item,
     image: serviceImages[index],
+    id: serviceIds[index],
   }));
+
+  useEffect(() => {
+    const scrollToHash = () => {
+      const id = window.location.hash.replace("#", "");
+      if (!id) return;
+      document.getElementById(id)?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    };
+    const timer = window.setTimeout(scrollToHash, 80);
+    window.addEventListener("hashchange", scrollToHash);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("hashchange", scrollToHash);
+    };
+  }, []);
 
   return (
     <div>
@@ -32,7 +59,11 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto">
           <div className="space-y-16">
             {services.map((service, index) => (
-              <Card key={index} className="overflow-hidden">
+              <Card
+                key={service.id}
+                id={service.id}
+                className="scroll-mt-28 overflow-hidden"
+              >
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
                   <div
                     className={`bg-muted ${
@@ -47,7 +78,7 @@ export default function ServicesPage() {
                   </div>
 
                   <div
-                    className={`p-8 flex flex-col justify-center ${
+                    className={`flex flex-col justify-center p-5 min-w-0 sm:p-8 ${
                       index % 2 === 1 ? "lg:order-1" : ""
                     }`}
                   >

@@ -18,6 +18,7 @@ export default function HomePage() {
       description: t.home.service1Desc,
       image: "/Brow.PNG",
       imageClass: "object-center",
+      href: "/services#permanent-makeup",
     },
     {
       icon: Heart,
@@ -25,6 +26,7 @@ export default function HomePage() {
       description: t.home.service2Desc,
       image: "/LashLami.JPG",
       imageClass: "object-center",
+      href: "/services#brow-lash",
     },
     {
       icon: GraduationCap,
@@ -32,6 +34,7 @@ export default function HomePage() {
       description: t.home.service3Desc,
       image: "/PTraning.jpg",
       imageClass: "object-[center_22%]",
+      href: "/training",
     },
   ];
 
@@ -54,7 +57,7 @@ export default function HomePage() {
         <div className="flex justify-center py-10">
           <Button
             asChild
-            className="h-auto rounded-full border border-secondary bg-secondary px-10 py-4 text-[12px] tracking-[0.28em] text-white shadow-[0_12px_32px_rgba(255,79,154,0.4)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-secondary hover:shadow-[0_16px_36px_rgba(255,79,154,0.28)] sm:px-12 sm:text-[13px]"
+            className="h-auto max-w-[calc(100%-2rem)] rounded-full border border-secondary bg-secondary px-6 py-4 text-center text-[11px] tracking-[0.18em] text-white shadow-[0_12px_32px_rgba(255,79,154,0.4)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-secondary hover:shadow-[0_16px_36px_rgba(255,79,154,0.28)] sm:px-12 sm:text-[13px] sm:tracking-[0.28em]"
           >
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
               {t.home.book}
@@ -79,9 +82,9 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {services.map((service, index) => (
+              <Link key={index} href={service.href} className="block">
               <Card
-                key={index}
-                className="overflow-hidden group hover:shadow-xl transition-shadow"
+                className="overflow-hidden group hover:shadow-xl transition-shadow h-full"
               >
                 <div className="aspect-[4/3] overflow-hidden">
                   <ImageWithFallback
@@ -110,6 +113,7 @@ export default function HomePage() {
                   </p>
                 </CardContent>
               </Card>
+              </Link>
             ))}
           </div>
 
@@ -127,15 +131,15 @@ export default function HomePage() {
       <section className="py-20 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="relative">
-              <div className="rounded-lg overflow-hidden bg-muted">
+            <div className="relative min-w-0">
+              <div className="overflow-hidden rounded-lg bg-muted">
                 <ImageWithFallback
                   src="/MEET_Marina.jpg"
                   alt="Marina Nozhka"
-                  className="w-full h-auto object-contain md:aspect-[3/4] md:h-full md:object-cover md:object-[center_20%]"
+                  className="h-auto w-full object-contain md:aspect-[3/4] md:h-full md:object-cover md:object-[center_20%]"
                 />
               </div>
-              <div className="absolute -bottom-6 -right-6 w-64 h-64 bg-secondary/20 rounded-lg -z-10" />
+              <div className="absolute -bottom-6 right-0 -z-10 hidden h-64 w-64 rounded-lg bg-secondary/20 sm:block sm:-right-6" />
             </div>
 
             <div>

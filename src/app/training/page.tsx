@@ -119,7 +119,7 @@ function CourseCarousel({
         {courses.map((course) => (
           <Card
             key={course.id}
-            className="w-[min(100%,36rem)] shrink-0 snap-center overflow-hidden lg:w-[min(100%,48rem)]"
+            className="w-[min(calc(100vw-2rem),36rem)] max-w-full shrink-0 snap-center overflow-hidden lg:w-[min(100%,48rem)]"
           >
             <div className="grid grid-cols-1 lg:grid-cols-2">
               <div className="aspect-[4/3] lg:aspect-auto lg:min-h-[22rem]">

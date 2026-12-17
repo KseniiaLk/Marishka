@@ -45,12 +45,12 @@ export default function ContactPage() {
                     size="lg"
                     className="bg-secondary text-secondary-foreground hover:bg-secondary/90 px-6"
                   >
-                    Boka tid
+                    {t.contact.book}
                     <ArrowUpRight className="ml-2" size={18} />
                   </Button>
                 </a>
                 <p className="text-muted-foreground font-light">
-                  To book an appointment, please use the booking link below.
+                  {t.contact.bookHint}
                 </p>
               </CardContent>
             </Card>

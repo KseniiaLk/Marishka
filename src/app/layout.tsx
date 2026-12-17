@@ -36,11 +36,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${alegreya.variable} ${cormorant.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col overflow-x-hidden">
         <CherryBlossomAtmosphere />
         <LanguageProvider>
           <Navigation />
-          <main className="relative z-10 flex-1">{children}</main>
+          <main className="relative z-10 min-w-0 flex-1">{children}</main>
           <Footer />
         </LanguageProvider>
       </body>

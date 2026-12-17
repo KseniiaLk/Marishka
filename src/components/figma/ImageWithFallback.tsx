@@ -23,7 +23,7 @@ export function ImageWithFallback({
     <img
       src={typeof currentSrc === "string" ? currentSrc : fallbackSrc}
       alt={alt ?? ""}
-      className={className}
+      className={["max-w-full", className].filter(Boolean).join(" ")}
       onError={() => setCurrentSrc(fallbackSrc)}
       {...props}
     />

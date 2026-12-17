@@ -29,7 +29,7 @@ export function PageHero({
 
       <div className="relative z-10 mx-auto w-full max-w-4xl text-center text-white">
         <h1
-          className={`text-5xl sm:text-6xl [text-shadow:0_2px_18px_rgba(0,0,0,0.45)] ${
+          className={`break-words px-1 text-4xl sm:text-5xl md:text-6xl [text-shadow:0_2px_18px_rgba(0,0,0,0.45)] ${
             subtitle ? "mb-6" : ""
           }`}
           style={{ fontFamily: "var(--font-heading)" }}

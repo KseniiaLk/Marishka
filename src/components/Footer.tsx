@@ -24,22 +24,22 @@ export function Footer() {
           <div>
             <h4 className="font-normal mb-4">{t.footer.contact}</h4>
             <div className="space-y-3 text-sm font-light">
-              <div className="flex items-center gap-2 text-gray-300">
+              <div className="flex min-w-0 items-start gap-2 text-gray-300">
                 <MapPin size={16} />
                 <a
                   href="https://www.google.com/maps/search/?api=1&query=Pastellv%C3%A4gen+9,+121+36,+Johanneshov"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-secondary transition-colors"
+                  className="break-words hover:text-secondary transition-colors"
                 >
                   Pastellvägen 9, 121 36, Johanneshov
                 </a>
               </div>
-              <div className="flex items-center gap-2 text-gray-300">
+              <div className="flex min-w-0 items-start gap-2 text-gray-300">
                 <Mail size={16} />
                 <a
                   href="mailto:marinanozhka91@gmail.com"
-                  className="hover:text-secondary transition-colors"
+                  className="break-all hover:text-secondary transition-colors"
                 >
                   marinanozhka91@gmail.com
                 </a>
